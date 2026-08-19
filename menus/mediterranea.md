@@ -12,3 +12,7 @@ La cocina mediterranea es famosa por sus sabores frescos y auténticos, basados 
 - Vino tinto Chianti.
 - Agua con gas.
 - Limoncello como digestivo.
+
+## Consejos
+- Usa ingredientes frescos para mejores resultados.
+- Acompaña con pan artesanal para una experiencia completa.
